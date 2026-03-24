@@ -1,0 +1,22 @@
+[task]
+id = "hr-offboarding-report"
+name = "HR Offboarding Report Generation"
+description = "Generate compliant employee offboarding report package with final pay calculations, COBRA estimates, and notification letters"
+domain = "human_resources"
+difficulty = "medium"
+timeout = 600
+max_rounds = 30
+
+[task.skills]
+required = ["hr-offboarding-report"]
+distractor = []
+
+[task.tags]
+categories = ["data-processing", "compliance", "report-generation"]
+tools_needed = ["python", "file-io", "json", "csv"]
+composability = 1  # single skill required
+
+[task.metadata]
+author = "benchmark-contributor"
+version = "1.0.0"
+created = "2026-03-24"

@@ -1,0 +1,6 @@
+employee_id,first_name,last_name,department,title,annual_salary,hire_date,last_working_day,termination_type,pto_balance_hours
+EMP-1042,Sarah,Chen,Engineering,Senior Software Engineer,145000,2019-06-15,2026-04-15,layoff,120
+EMP-1187,Marcus,Rivera,Sales,Account Executive,95000,2022-01-10,2026-04-30,voluntary_resignation,40
+EMP-1203,Anika,Patel,Engineering,Engineering Manager,165000,2017-03-01,2026-04-15,layoff,88
+EMP-1089,James,O'Brien,Customer Support,Support Team Lead,78000,2023-08-21,2026-04-10,involuntary,16
+EMP-0834,Linda,Yamamoto,Finance,Senior Financial Analyst,125000,2014-11-03,2026-05-29,retirement,200

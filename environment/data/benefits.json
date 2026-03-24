@@ -1,0 +1,37 @@
+{
+  "EMP-1042": {
+    "plan_type": "family",
+    "monthly_employee_contribution": 450.00,
+    "monthly_employer_contribution": 1250.00,
+    "dental_employer_contribution": 85.00,
+    "vision_employer_contribution": 25.00
+  },
+  "EMP-1187": {
+    "plan_type": "individual",
+    "monthly_employee_contribution": 180.00,
+    "monthly_employer_contribution": 680.00,
+    "dental_employer_contribution": 45.00,
+    "vision_employer_contribution": 15.00
+  },
+  "EMP-1203": {
+    "plan_type": "family",
+    "monthly_employee_contribution": 450.00,
+    "monthly_employer_contribution": 1250.00,
+    "dental_employer_contribution": 85.00,
+    "vision_employer_contribution": 25.00
+  },
+  "EMP-1089": {
+    "plan_type": "individual_plus_one",
+    "monthly_employee_contribution": 320.00,
+    "monthly_employer_contribution": 950.00,
+    "dental_employer_contribution": 65.00,
+    "vision_employer_contribution": 20.00
+  },
+  "EMP-0834": {
+    "plan_type": "family",
+    "monthly_employee_contribution": 450.00,
+    "monthly_employer_contribution": 1250.00,
+    "dental_employer_contribution": 85.00,
+    "vision_employer_contribution": 25.00
+  }
+}
